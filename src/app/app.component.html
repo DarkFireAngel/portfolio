@@ -1,9 +1,6 @@
 <!-- Navigation -->
 <nav class="navbar">
   <div class="container nav-content">
-    <div class="logo">
-      <img src="logo-an.png" alt="AN Logo" class="logo-img" />
-    </div>
     <ul class="nav-links">
       <li><a (click)="scrollToSection('home')">Home</a></li>
       <li><a (click)="scrollToSection('projects')">Progetti</a></li>
@@ -18,7 +15,10 @@
   <div class="container">
     <div class="hero-content fade-in-up">
       <div class="hero-text">
-        <h1 class="hero-name">{{ name }}</h1>
+        <div class="hero-title-row">
+          <img src="logo-an.png" alt="AN Logo" class="hero-logo" />
+          <h1 class="hero-name">{{ name }}</h1>
+        </div>
         <p class="hero-role gradient-text">{{ title }}</p>
         <p class="hero-tagline">{{ tagline }}</p>
         <div class="cta-buttons">

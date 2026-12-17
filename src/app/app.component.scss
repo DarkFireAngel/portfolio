@@ -76,23 +76,18 @@ section {
 
     .nav-content {
         display: flex;
-        justify-content: space-between;
+        justify-content: center;
         align-items: center;
-    }
-
-    .logo-img {
-        height: 36px;
-        width: auto;
     }
 
     .nav-links {
         display: flex;
-        gap: 2.5rem;
+        gap: 3rem;
         list-style: none;
 
         a {
             color: var(--text-secondary);
-            font-size: 0.9rem;
+            font-size: 1.05rem;
             font-weight: 500;
             cursor: pointer;
             transition: all 0.3s ease;
@@ -118,10 +113,23 @@ section {
         max-width: 780px;
     }
 
+    .hero-title-row {
+        display: flex;
+        align-items: center;
+        gap: 1.25rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-logo {
+        height: 68px;
+        width: auto;
+        object-fit: contain;
+    }
+
     .hero-name {
         font-size: 4.5rem;
         font-weight: 900;
-        margin-bottom: 0.5rem;
+        margin-bottom: 0;
         letter-spacing: -0.04em;
         font-family: var(--font-heading);
     }
@@ -602,6 +610,10 @@ section {
         display: none;
     }
 
+    .hero .hero-title-row {
+        justify-content: center;
+    }
+
     .hero .hero-name {
         font-size: 3rem;
     }
@@ -644,6 +656,10 @@ section {
     }
 
     /* Hero */
+    .hero .hero-logo {
+        height: 44px;
+    }
+
     .hero .hero-name {
         font-size: 2.4rem;
         letter-spacing: -0.02em;
