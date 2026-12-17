@@ -12,10 +12,10 @@ import { CommonModule } from '@angular/common';
 export class AppComponent {
   // Personal Info
   name = 'ANGELO NICOLACI';
-  title = 'SOFTWARE DEVELOPER | FULL STACK';
-  tagline = 'Specializzato in sistemi backend e frontend personalizzati tramite codice pulito e creatività.';
+  title = 'FRONT-END DEVELOPER';
+  tagline = 'Sviluppo interfacce web con Angular e TypeScript, con solide basi back-end in Java e Python.';
   
-  bioDetailed = `Sviluppatore Full-Stack con focus sul back-end e solide competenze front-end, specializzato in Angular, TypeScript e Java Spring.
+  bioDetailed = `Sviluppatore Full-Stack con forte orientamento al front-end, specializzato in Angular e TypeScript, con solide basi back-end in Java Spring.
   Realizzo codice pulito, mantenibile e ben documentato, con attenzione alla struttura dell'architettura e alla qualità del software.
   Affronto ogni progetto in modo metodico e orientato alla risoluzione dei problemi, trasformando le idee in applicazioni stabili, scalabili e curate nei dettagli.`;
 
@@ -63,16 +63,6 @@ export class AppComponent {
       image: 'pipeline-workflow.png'
     },
     {
-      name: 'MyMitico App',
-      tagline: 'App Android per programma fedeltà con QR scanner e backend Firebase',
-      tech: ['Angular', 'TypeScript', 'Capacitor', 'Firebase', 'Tailwind CSS'],
-      problem: 'Creare un sistema di fidelizzazione clienti digitale, fruibile su Android, con gestione premi, scansione scontrini e pannello admin.',
-      solution: 'App web progressiva (PWA) convertita in APK Android tramite Capacitor, con autenticazione Firebase, Firestore realtime, scanner QR/codice e dashboard admin.',
-      results: 'App Android rilasciata e distribuita (v1.0.1) con scanner integrato, sistema punti, premi riscattabili e interfaccia admin completa.',
-      github: 'https://github.com/DarkFireAngel/mymitico-app',
-      image: 'mymitico-preview.png'
-    },
-    {
       name: 'DMI Bot Avvisi Canale F-N',
       tagline: 'Bot Telegram per monitoraggio avvisi docenti UniCT – CdL Informatica L-31',
       tech: ['Python', 'Telegram API', 'BeautifulSoup', 'SQLite', 'Docker', 'Railway'],
@@ -87,25 +77,11 @@ export class AppComponent {
   // Experience
   experience = [
     {
-      role: 'Academy AI for Legacy Language Modernization',
-      company: 'Aitho',
-      location: 'Catania (CT)',
-      period: 'Febbraio 2026 - Marzo 2026',
-      description: 'Percorso formativo su tecniche di modernizzazione di codice legacy tramite strumenti AI, con focus su analisi, refactoring e migrazione di sistemi datati. Tecnologie usate: AI Tools, Python, LangGraph, MLflow, Marimo.'
-    },
-    {
-      role: 'Academy Java Developer',
-      company: 'IGgroup',
-      location: 'Catania (CT)',
-      period: 'Gennaio 2026 - Febbraio 2026',
-      description: 'Formazione intensiva sullo sviluppo back-end in Java, con focus su Spring Boot, architetture REST e pattern enterprise. Tecnologie usate: Java, Spring Boot, REST API, Maven.'
-    },
-    {
       role: 'Front-end Developer',
       company: 'Darwin Technologies Srl',
       location: 'Catania (CT)',
       period: 'Settembre 2025 - Dicembre 2025',
-      description: 'Sviluppo feature e refactoring di componenti Angular esistenti. Versioning con Git/GitHub (workflow feature-branch) e task tracking su Azure DevOps. Traduzione di mockup Figma in interfacce responsive. Tecnologie usate: Angular, TypeScript, SCSS, Azure DevOps, Git/GitHub, Figma.'
+      description: 'Sviluppo feature e refactoring di componenti Angular esistenti. Gestione del codice con Git/GitHub (workflow feature-branch) e task su Azure DevOps. Traduzione di mockup Figma in interfacce responsive. Tecnologie usate: Angular, TypeScript, SCSS, Azure DevOps, Git/GitHub, Figma.'
     }
   ];
 
@@ -130,16 +106,6 @@ export class AppComponent {
   // Certifications
   certifications = [
     {
-      title: 'Attestato AI for Legacy Language Modernization',
-      issuer: 'Aitho',
-      date: '2026'
-    },
-    {
-      title: 'Attestato Java Developer',
-      issuer: 'IGgroup / Forma.Temp',
-      date: '2026'
-    },
-    {
       title: 'Patentino in Robotica Industriale – Use and Programming',
       issuer: 'Fondazione COMAU',
       date: '2023'
@@ -163,6 +129,18 @@ export class AppComponent {
 
   // Education
   education = [
+    {
+      degree: 'Academy AI for Legacy Language Modernization',
+      info: 'Modernizzazione di codice legacy con strumenti AI. Tecnologie: Python, LangGraph, MLflow, Marimo',
+      school: 'Aitho',
+      period: 'Febbraio 2026 - Marzo 2026'
+    },
+    {
+      degree: 'Academy Java Developer',
+      info: 'Sviluppo back-end in Java: Spring Boot, architetture REST. Tecnologie: Java, Spring Boot, REST API, Maven',
+      school: 'IGgroup',
+      period: 'Gennaio 2026 - Febbraio 2026'
+    },
     {
       degree: 'Web and Mobile Development',
       info: 'Diploma EQF Livello 5 | Voto: 110',
